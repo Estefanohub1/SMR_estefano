@@ -1,2 +1,7 @@
 Explicación
+<<<<<<< HEAD
 Cambio desde rama1
+=======
+Cambio desde rama2
+Cambio desde rama2
+>>>>>>> rama2
